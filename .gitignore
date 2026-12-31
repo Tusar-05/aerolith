@@ -1,0 +1,21 @@
+# Scratch and runtime artifacts
+tmp/
+*.log
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Blender backup files
+*.blend1
+*.blend2
+
+# Low-res iteration renders (keep final renders/raw/)
+renders/preview/
+
+# Vercel local state
+.vercel/
+
+# OS files
+.DS_Store
+Thumbs.db
